@@ -1,0 +1,6 @@
+{
+  "name": "AstigCards",
+  "description": "A high-contrast premium dark-themed study companion for digital memorization and flashcard mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
